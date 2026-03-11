@@ -1,0 +1,29 @@
+opencollection: 1.0.0
+
+info:
+  name: name
+config:
+  proxy:
+    inherit: true
+    config:
+      protocol: http
+      hostname: ""
+      port: ""
+      auth:
+        username: ""
+        password: ""
+      bypassProxy: ""
+
+request:
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE3NzMyMDQ0MDU4MjYsInVzZXJuYW1lIjoia2FraXNoIiwiaWF0IjoxNzczMjA0NDA1LCJleHAiOjE3NzMyOTA4MDV9.5q8oTwuRt0jQ0YV8L64exyGGSdIanKhCB7Op2B8LGZY
+  variables:
+    - name: HUBABA
+      value: https://kitek.ktkv.dev/marketplace/
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

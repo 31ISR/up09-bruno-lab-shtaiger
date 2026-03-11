@@ -1,0 +1,23 @@
+info:
+  name: registr
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{HUBABA}}/api/auth/register"
+  body:
+    type: json
+    data: |-
+      {
+        "username": "kakish",
+        "password": "sosal?",
+        "email": "test@example.com"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
